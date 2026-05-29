@@ -1,0 +1,12 @@
+{
+	"m_BounceCombine": 3,
+	"m_Bounciness": 0.4,
+	"m_CorrespondingSourceObject": { "m_Collection": "dcb46ec4ed3d8ee4baa32f2bb171e8cc", "m_PathID": 0 },
+	"m_DynamicFriction": 0.4,
+	"m_FrictionCombine": 1,
+	"m_HideFlags": 0,
+	"m_Name": "SlipperyBouncy",
+	"m_PrefabAsset": { "m_Collection": "dcb46ec4ed3d8ee4baa32f2bb171e8cc", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "dcb46ec4ed3d8ee4baa32f2bb171e8cc", "m_PathID": 0 },
+	"m_StaticFriction": 0.2
+}

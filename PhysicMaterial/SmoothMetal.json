@@ -1,0 +1,12 @@
+{
+	"m_BounceCombine": 1,
+	"m_Bounciness": 0,
+	"m_CorrespondingSourceObject": { "m_Collection": "0b17b11680485784597bb7402d2e23e1", "m_PathID": 0 },
+	"m_DynamicFriction": 0.4,
+	"m_FrictionCombine": 0,
+	"m_HideFlags": 0,
+	"m_Name": "SmoothMetal",
+	"m_PrefabAsset": { "m_Collection": "0b17b11680485784597bb7402d2e23e1", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "0b17b11680485784597bb7402d2e23e1", "m_PathID": 0 },
+	"m_StaticFriction": 0.7
+}

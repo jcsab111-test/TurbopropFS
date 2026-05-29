@@ -1,0 +1,12 @@
+{
+	"m_BounceCombine": 1,
+	"m_Bounciness": 0,
+	"m_CorrespondingSourceObject": { "m_Collection": "bb6f6b8bcf10f434ca83d163f34dd822", "m_PathID": 0 },
+	"m_DynamicFriction": 2,
+	"m_FrictionCombine": 0,
+	"m_HideFlags": 0,
+	"m_Name": "GrippyPerson",
+	"m_PrefabAsset": { "m_Collection": "bb6f6b8bcf10f434ca83d163f34dd822", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "bb6f6b8bcf10f434ca83d163f34dd822", "m_PathID": 0 },
+	"m_StaticFriction": 2
+}

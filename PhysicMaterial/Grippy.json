@@ -1,0 +1,12 @@
+{
+	"m_BounceCombine": 1,
+	"m_Bounciness": 0,
+	"m_CorrespondingSourceObject": { "m_Collection": "4470a4ade91724f40a75fa72baa2c7dc", "m_PathID": 0 },
+	"m_DynamicFriction": 10,
+	"m_FrictionCombine": 3,
+	"m_HideFlags": 0,
+	"m_Name": "Grippy",
+	"m_PrefabAsset": { "m_Collection": "4470a4ade91724f40a75fa72baa2c7dc", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "4470a4ade91724f40a75fa72baa2c7dc", "m_PathID": 0 },
+	"m_StaticFriction": 10
+}

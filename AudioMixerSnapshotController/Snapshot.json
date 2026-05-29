@@ -1,0 +1,53 @@
+{
+	"m_AudioMixer": { "m_Collection": "sharedassets1.assets", "m_PathID": 513 },
+	"m_CorrespondingSourceObject": { "m_Collection": "sharedassets1.assets", "m_PathID": 0 },
+	"m_FloatValues": [
+		{
+			"Key": {
+				"m_Data_0_": 457094721,
+				"m_Data_1_": 1263024794,
+				"m_Data_2_": 3719661995,
+				"m_Data_3_": 2275764389
+			},
+			"Value": 0
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1264275303,
+				"m_Data_1_": 1139212701,
+				"m_Data_2_": 1137537682,
+				"m_Data_3_": 4122030555
+			},
+			"Value": 1
+		},
+		{
+			"Key": {
+				"m_Data_0_": 841261996,
+				"m_Data_1_": 1283912285,
+				"m_Data_2_": 4238662530,
+				"m_Data_3_": 2005590590
+			},
+			"Value": 22000
+		},
+		{
+			"Key": {
+				"m_Data_0_": 1899011923,
+				"m_Data_1_": 1316151728,
+				"m_Data_2_": 2587512730,
+				"m_Data_3_": 2681520961
+			},
+			"Value": 1
+		}
+	],
+	"m_HideFlags": 0,
+	"m_Name": "Snapshot",
+	"m_PrefabAsset": { "m_Collection": "sharedassets1.assets", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "sharedassets1.assets", "m_PathID": 0 },
+	"m_SnapshotID": {
+		"m_Data_0_": 667482484,
+		"m_Data_1_": 1295139232,
+		"m_Data_2_": 2498601133,
+		"m_Data_3_": 2024859511
+	},
+	"m_TransitionOverrides": []
+}

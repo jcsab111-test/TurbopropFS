@@ -1,0 +1,44 @@
+namespace UnityEngine.Advertisements.Platform.Unsupported
+{
+	internal sealed class UnsupportedPlatform : INativePlatform
+	{
+		public void SetupPlatform(IPlatform platform)
+		{
+		}
+
+		public void Initialize(string gameId, bool testMode, IUnityAdsInitializationListener initializationListener)
+		{
+		}
+
+		public void Load(string placementId, LoadOptions loadOptions, IUnityAdsLoadListener loadListener)
+		{
+		}
+
+		public void Show(string placementId, string objectId, IUnityAdsShowListener showListener)
+		{
+		}
+
+		public void SetMetaData(MetaData metaData)
+		{
+		}
+
+		public bool GetDebugMode()
+		{
+			return false;
+		}
+
+		public void SetDebugMode(bool debugMode)
+		{
+		}
+
+		public string GetVersion()
+		{
+			return null;
+		}
+
+		public bool IsInitialized()
+		{
+			return false;
+		}
+	}
+}
